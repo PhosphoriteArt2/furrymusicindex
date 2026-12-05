@@ -27,21 +27,21 @@
 </script>
 
 <svelte:head>
-  <title>FURRY MUSIC INDEX</title>
+	<title>FURRY MUSIC INDEX</title>
 </svelte:head>
 
 <div class="relative font-normal text-xl text-white">
-	<div class="relative top-[340px] flex justify-center pt-4">
-		<div class="container max-w-5xl px-8 py-8">
+	<div class="relative top-[256px] flex justify-center pt-4 md:top-[396px]">
+		<div class="container max-w-5xl px-8 py-8 pt-4 md:pt-8">
 			<div class="z-10 bg-darkbg">
 				<Intro />
 				<Search bind:search bind:tags allTags={data.allTags} />
 				<MusicIndex {music} />
-        <Info />
+				<Info />
 			</div>
 		</div>
 	</div>
-	<div class="absolute top-0 -z-20 overflow-hidden">
+	<div class="absolute top-14 -z-20 w-full overflow-hidden">
 		<Logo />
 	</div>
 </div>

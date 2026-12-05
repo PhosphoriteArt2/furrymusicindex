@@ -1,5 +1,5 @@
 export interface MusicEntry {
-  name: string;
-  tags: string[];
-  example: string;
+	name: string;
+	tags: string[];
+	example: string;
 }

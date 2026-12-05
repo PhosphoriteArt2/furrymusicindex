@@ -10,7 +10,7 @@
 <div class="flex flex-wrap justify-center">
 	{#each allTags as tag (tag)}
 		<button
-			class="rounded-full px-2 py-1 m-0.5 text-sm"
+			class="m-0.5 rounded-full px-2 py-1 text-sm"
 			class:bg-neutral-700={!tags.includes(tag)}
 			class:bg-green-700={tags.includes(tag)}
 			onclick={() => {

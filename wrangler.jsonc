@@ -1,15 +1,15 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "furry-music-index-reskin",
-  "compatibility_date": "2026-12-01",
-  "assets": {
-    "directory": "./build",
-    "not_found_handling": "404-page",
-    "html_handling": "drop-trailing-slash"
-  },
-  "workers_dev": true,
-  "preview_urls": true,
-  "observability": {
-    "enabled": true
-  }
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "furry-music-index-reskin",
+	"compatibility_date": "2026-12-01",
+	"assets": {
+		"directory": "./build",
+		"not_found_handling": "404-page",
+		"html_handling": "drop-trailing-slash"
+	},
+	"workers_dev": true,
+	"preview_urls": true,
+	"observability": {
+		"enabled": true
+	}
 }

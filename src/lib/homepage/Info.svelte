@@ -1,5 +1,5 @@
-<div id="info" class="flex flex-col items-center text-center w-full text-lg pt-8">
-	<div class="text-4xl font-bold mb-2">THERE'S EVEN MORE FURRY MUSIC THAN THIS</div>
+<div id="info" class="flex w-full flex-col items-center pt-8 text-center text-lg">
+	<div class="mb-2 text-4xl font-bold">THERE'S EVEN MORE FURRY MUSIC THAN THIS</div>
 	<div>
 		If you can believe it, this is not an exhaustive resource! I'll try to update this when I can
 		but the sheer amount of people making music (and sheer amount of executive dysfunction I have)

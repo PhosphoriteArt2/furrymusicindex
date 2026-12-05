@@ -226,7 +226,6 @@
   tags:
     - LOFI
     - CHILLHOP
-    - ''
   example: https://bandcamp.com/EmbeddedPlayer/album=442136388/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: PLUREL
   tags:
@@ -633,7 +632,6 @@
     - ELECTRONIC
     - INDIE ROCK
     - HYPERPOP
-    - ''
   example: https://bandcamp.com/EmbeddedPlayer/album=3055219229/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: A FOX NAMED COYOTE
   tags:
@@ -1122,7 +1120,6 @@
   tags:
     - POP
     - POP ROCK
-    - ''
   example: https://bandcamp.com/EmbeddedPlayer/album=690951613/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: PATRICIA TAXXON
   tags:
@@ -1352,7 +1349,6 @@
     - ELECTRONIC
     - EXPERIMENTAL
     - ROCK
-    - ''
   example: https://bandcamp.com/EmbeddedPlayer/album=2251604909/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: BAGEL FANCLUB
   tags:
@@ -1377,7 +1373,6 @@
     - HOUSE
     - TECHNO
     - DRUM AND BASS
-    - ''
   example: https://bandcamp.com/EmbeddedPlayer/album=3646182606/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: SPRIT
   tags:
@@ -1467,7 +1462,6 @@
     - ELECTRONIC
     - EDM
     - DIGITAL FUSION
-    - ''
   example: https://bandcamp.com/EmbeddedPlayer/album=1280707368/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: LILITHPAD
   tags:

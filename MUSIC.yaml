@@ -68,7 +68,7 @@
   example: https://bandcamp.com/EmbeddedPlayer/album=771676896/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: LULAMOON
   tags:
-    - HIP HOP
+    - HIP-HOP
     - RAP
     - BOOM BAP
     - LOFI
@@ -727,7 +727,7 @@
 - name: CTRLKITTY
   tags:
     - RAP
-    - HIP HOP
+    - HIP-HOP
     - BEDROOM RAP
   example: https://bandcamp.com/EmbeddedPlayer/album=1494421061/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: LOLLIE

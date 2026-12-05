@@ -4,21 +4,22 @@
 
 	interface Props {
 		entry: MusicEntry;
-    initialLoaded: boolean
+		initialLoaded: boolean;
 	}
 
 	const { entry, initialLoaded = false }: Props = $props();
+	// svelte-ignore state_referenced_locally
 	let placeholder = $state(!initialLoaded);
 	let refState = $state({ didObserve: false, at: 0 });
 
-const embedHeight = $derived.by(() => {
-        if (entry.example.includes("apple")) {
-            return "500px";
-        } else if (entry.example.includes("soundcloud")) {
-            return "500px";
-        }
-        return "120px";  // default
-    })
+	const embedHeight = $derived.by(() => {
+		if (entry.example.includes('apple')) {
+			return '500px';
+		} else if (entry.example.includes('soundcloud')) {
+			return '500px';
+		}
+		return '120px'; // default
+	});
 
 	const lazy: Action<HTMLDivElement> = (el) => {
 		let timeouts: ReturnType<typeof setTimeout>[] = [];
@@ -55,25 +56,28 @@ const embedHeight = $derived.by(() => {
 {#snippet loader(loading: boolean)}
 	<div role="status" class="absolute top-0 right-0 bottom-0 left-0" class:animate-pulse={loading}>
 		<div
-			class="m-4 p-4 text-neutral-400 w-max inline-flex items-center flex-col justify-center rounded-2xl bg-neutral-700 font-bold"
+			class="m-4 inline-flex w-max flex-col items-center justify-center rounded-2xl bg-neutral-700 p-4 font-bold text-neutral-400"
 		>
-    {#if loading}
-			<div>Loading...</div>
-			<div class="text-sm">(bandcamp can take a while)</div>
-      {:else}
-			<div>Waiting to load</div>
-      {/if}
+			{#if loading}
+				<div>Loading...</div>
+				<div class="text-sm">(bandcamp can take a while)</div>
+			{:else}
+				<div>Waiting to load</div>
+			{/if}
 		</div>
 	</div>
 {/snippet}
 
-<div class="flex w-full flex-col my-8" use:lazy>
+<div class="my-8 flex w-full flex-col" use:lazy>
 	{#if placeholder}
 		<div class="relative mb-4 flex w-32 items-center pl-16" style="height: {embedHeight}">
 			{@render loader(false)}
 		</div>
 	{:else}
-		<div class="relative mb-4 flex w-full items-center justify-center" style="height: {embedHeight}">
+		<div
+			class="relative mb-4 flex w-full items-center justify-center"
+			style="height: {embedHeight}"
+		>
 			{@render loader(true)}
 			<iframe
 				title="Example track from {entry.name}"

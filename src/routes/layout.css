@@ -4,17 +4,17 @@
 @plugin '@tailwindcss/typography';
 
 @theme {
-  --font-header: "Lato", sans-serif;
-  --font-callout: "Georgia", "Arial", sans-serif;
-  --font-normal: "Helvetica Neue", "Arial", sans-serif;
-  --color-darkbg: rgba(50,50,50,1);
+	--font-header: 'Lato', sans-serif;
+	--font-callout: 'Georgia', 'Arial', sans-serif;
+	--font-normal: 'Helvetica Neue', 'Arial', sans-serif;
+	--color-darkbg: rgba(50, 50, 50, 1);
 }
 
-body { 
-  background-color: var(--color-darkbg)
+body {
+	background-color: var(--color-darkbg);
 }
 
 a {
-  text-decoration: underline;
-  color: var(--color-neutral-300);
+	text-decoration: underline;
+	color: var(--color-neutral-300);
 }

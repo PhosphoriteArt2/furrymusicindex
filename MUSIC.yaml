@@ -1059,15 +1059,6 @@
     - HARDSTYLE
     - BREAKCORE
   example: https://bandcamp.com/EmbeddedPlayer/album=2855759103/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-- name: EXIT MOUSE
-  tags:
-    - ALTERNATIVE
-    - INDIE ROCK
-    - FOLK ROCK
-    - TRIPHOP
-    - CHIPTUNE
-    - ELECTRONIC ROCK
-  example: https://bandcamp.com/EmbeddedPlayer/album=1011383630/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: THAT DAMN LEMUR
   tags:
     - ROCK
@@ -1599,3 +1590,25 @@
     - PROGRESSIVE METAL
     - POST METAL
   example: https://bandcamp.com/EmbeddedPlayer/album=1267051089/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SPLATTERTOON909
+  tags:
+    - SPEEDCORE
+    - BREAKCORE
+    - HARD TECHNO
+    - AMBIENT TECHNO
+  example: https://bandcamp.com/EmbeddedPlayer/album=1942089285/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: CONCRETE
+    - ELECTRONIC
+    - EXPERIMENTAL
+    - AMBIENT ELECTRONIC
+    - AMBIENT POP
+    - EXPERIMENTAL AMBIENT
+  example: https://bandcamp.com/EmbeddedPlayer/album=2255887608/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: PENELOPE MURIDAE
+    - ELECTRONIC
+    - POP
+    - BREAKBEAT
+    - AMBIENT
+    - JUNGLE
+    - TRANCE
+  example: https://bandcamp.com/EmbeddedPlayer/album=455171301/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/

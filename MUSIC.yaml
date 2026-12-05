@@ -224,7 +224,7 @@
   tags:
     - LOFI
     - CHILLHOP
-    - ""
+    - ''
   example: https://bandcamp.com/EmbeddedPlayer/album=442136388/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: PLUREL
   tags:
@@ -631,7 +631,7 @@
     - ELECTRONIC
     - INDIE ROCK
     - HYPERPOP
-    - ""
+    - ''
   example: https://bandcamp.com/EmbeddedPlayer/album=3055219229/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: A FOX NAMED COYOTE
   tags:
@@ -1002,7 +1002,7 @@
     - JUNGLE
     - DRUM AND BASS
   example: https://bandcamp.com/EmbeddedPlayer/album=119965675/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-- name: "{ELSEIF}"
+- name: '{ELSEIF}'
   tags:
     - ELECTRONIC
     - PROGRESSIVE TRANCE
@@ -1120,7 +1120,7 @@
   tags:
     - POP
     - POP ROCK
-    - ""
+    - ''
   example: https://bandcamp.com/EmbeddedPlayer/album=690951613/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: PATRICIA TAXXON
   tags:
@@ -1132,16 +1132,16 @@
     - INDIE POP
     - DUB POP
   example: https://bandcamp.com/EmbeddedPlayer/album=4218130054/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-- name: "MAGE MASHER"
+- name: 'MAGE MASHER'
   tags:
-    - "ELECTRONIC"
-    - "EDM"
-    - "BREAKS"
-    - "LOFI"
-    - "TRAP"
-    - "WAVE"
-    - "CHILLHOP"
-    - "DUBSTEP"
+    - 'ELECTRONIC'
+    - 'EDM'
+    - 'BREAKS'
+    - 'LOFI'
+    - 'TRAP'
+    - 'WAVE'
+    - 'CHILLHOP'
+    - 'DUBSTEP'
   example: https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2247045602&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true
   note: FKA NOKBIENT
 - name: PER INK
@@ -1350,7 +1350,7 @@
     - ELECTRONIC
     - EXPERIMENTAL
     - ROCK
-    - ""
+    - ''
   example: https://bandcamp.com/EmbeddedPlayer/album=2251604909/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: BAGEL FANCLUB
   tags:
@@ -1375,7 +1375,7 @@
     - HOUSE
     - TECHNO
     - DRUM AND BASS
-    - ""
+    - ''
   example: https://bandcamp.com/EmbeddedPlayer/album=3646182606/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: SPRIT
   tags:
@@ -1465,7 +1465,7 @@
     - ELECTRONIC
     - EDM
     - DIGITAL FUSION
-    - ""
+    - ''
   example: https://bandcamp.com/EmbeddedPlayer/album=1280707368/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: LILITHPAD
   tags:

@@ -425,9 +425,13 @@
     - HAPPY HARDCORE
     - JERSEY CLUB
   example: https://bandcamp.com/EmbeddedPlayer/album=4233934530/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-- name: EMIL KJ
+- name: EMIL KJØLHEDE
   tags:
-    - Ø
+    - AMBIENT
+    - ELECTRONIC
+    - PUNK
+    - INDIE ROCK
+    - EXPERIMENTAL
   example: https://bandcamp.com/EmbeddedPlayer/album=386101774/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: LAMPING
   tags:

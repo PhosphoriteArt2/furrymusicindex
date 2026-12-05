@@ -1,10 +1,5 @@
-# ok since all the data on the site was all uppercase I'm gonna just
-# force everything to uppercase on the website.
-# scraped from https://sites.google.com/view/furrymusicindex/?pli=1&authuser=0 on Fri Dec 4
 # Completely put together by https://bsky.app/profile/hyenablood.yeen.world.
 
-# scraped using the following js inspector snippet on a copy of Chrome running with web security disabled.
-# JSON.stringify([...document.querySelectorAll('section.yaqOZd')].filter(s => ![...s.classList].includes("WxWicb")).map(s => [s, [s.querySelector('span.jgG6ef'), s.querySelectorAll('span.C9DxTc')[1], s.querySelector('iframe')]]).filter(t => t[1].every(e => !!e)).map(t => t[1]).map(t => [t[0].innerText, t[1].innerText.split(",").map(s => s.trim()).filter(s => !!s), t[2].contentWindow.document.querySelector('iframe').contentWindow.document.querySelector('iframe').contentWindow.document.querySelector('iframe')]).map(t => ({name: t[0], tags: t[1], style: t[2].getAttribute('style'), example: t[2].src})))
 - name: JUNE LALONDE
   tags:
     - ALT ROCK
@@ -65,11 +60,11 @@
 - name: ♥GOJII♥
   tags:
     - ELECTRONIC
-    - EDM
     - UKG
-    - TRANCE
-    - PROGRESSIVE HOUSE
     - BREAKS
+    - PROGRESSIVE HOUSE
+    - TRANCE
+    - EDM
   example: https://bandcamp.com/EmbeddedPlayer/album=771676896/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: LULAMOON
   tags:
@@ -184,6 +179,9 @@
 - name: MIDWEST, POST DEATH
   tags:
     - ROCK
+    - EMO
+    - FOLK
+    - INDIE ROCK
   example: https://bandcamp.com/EmbeddedPlayer/album=2668043271/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: JAYLAFLAME
   tags:
@@ -323,6 +321,14 @@
 - name: XAEV
   tags:
     - ELECTRONIC
+    - EDM
+    - PLUNDERPHONICS
+    - JERSEY CLUB
+    - HOUSE
+    - TECHNO
+    - BREAKCORE
+    - MELODIC DUBSTEP
+    - WAVE
   example: https://bandcamp.com/EmbeddedPlayer/album=1742624611/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: CAN OF BLISS
   tags:
@@ -334,6 +340,12 @@
 - name: DIESELSAURUS
   tags:
     - ELECTRONIC
+    - EDM
+    - SYNTHPOP
+    - TRANCE
+    - SYNTHWAVE
+    - COMPLEXTRO
+    - DUBSTEP
   example: https://bandcamp.com/EmbeddedPlayer/track=1458185864/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: HORSE CLUB
   tags:
@@ -397,6 +409,8 @@
   tags:
     - ELECTRONIC
     - EDM
+    - DRUM AND BASS
+    - LIQUID DRUM AND BASS
   example: https://bandcamp.com/EmbeddedPlayer/album=1582982959/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: FLOWER.PUPPY
   tags:
@@ -409,6 +423,9 @@
 - name: PABLO MORSEHEART
   tags:
     - ALTERNATIVE
+    - INDIE ROCK
+    - DREAM POP
+    - PSYCHEDELIC ROCK
   example: https://bandcamp.com/EmbeddedPlayer/album=908369769/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: KENDALL :3
   tags:
@@ -480,7 +497,12 @@
   example: https://bandcamp.com/EmbeddedPlayer/album=3407234978/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: POLYANA
   tags:
-    - E
+    - ELECTRONIC
+    - ALTERNATIVE
+    - RAP
+    - ELECTROPOP
+    - CLOUD RAP
+    - BITPOP
   example: https://bandcamp.com/EmbeddedPlayer/album=1387039072/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: CYSTEKE
   tags:
@@ -578,6 +600,7 @@
     - DARK AMBIENT
     - DRONE
     - DUNGEON SYNTH
+    - RITUAL AMBIENT
   example: https://bandcamp.com/EmbeddedPlayer/album=1713471699/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: LIZZY'S PERSONAL ARMY
   tags:
@@ -629,6 +652,9 @@
 - name: TRASH MODJO
   tags:
     - ELECTRONIC
+    - HOUSE
+    - FRENCH HOUSE
+    - POP
   example: https://bandcamp.com/EmbeddedPlayer/album=3010449540/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: IGITUR
   tags:
@@ -700,7 +726,7 @@
 - name: CTRLKITTY
   tags:
     - RAP
-    - HIP HOP
+    - HIP-HOP
     - BEDROOM RAP
   example: https://bandcamp.com/EmbeddedPlayer/album=1494421061/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: LOLLIE
@@ -727,7 +753,12 @@
   example: https://bandcamp.com/EmbeddedPlayer/album=1441974917/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: SANFEAR
   tags:
-    - E
+    - ELECTRONIC
+    - NEUROFUNK
+    - DRUM AND BASS
+    - BAILE FUNK
+    - CUMBIA
+    - EDM
   example: https://bandcamp.com/EmbeddedPlayer/album=3724548221/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: CHIMERA CHIMERA!
   tags:
@@ -766,13 +797,21 @@
 - name: DRAZ
   tags:
     - ELECTRONIC
+    - EDM
+    - GLOBAL CLUB
+    - HOUSE
+    - DUBSTEP
   example: https://bandcamp.com/EmbeddedPlayer/album=1275214079/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: SOR★彡
   tags:
     - ELECTRONIC
+    - FUTURE POP
+    - POP
+    - DRUM AND BASS
+    - CHILLOUT
   example: https://bandcamp.com/EmbeddedPlayer/album=678802919/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: LLEWELYN
-  tags: 
+  tags:
     - HARDCORE
     - SCRAMZ
     - SCREAMO
@@ -790,6 +829,9 @@
 - name: WOLFMAGIC
   tags:
     - ELECTRONIC
+    - EDM
+    - DUBSTEP
+    - TEAROUT
   example: https://bandcamp.com/EmbeddedPlayer/track=189650144/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: THRASH PANDA
   tags:
@@ -864,6 +906,10 @@
 - name: LABIRHIN
   tags:
     - ELECTRONIC
+    - ORCHESTRAL
+    - CHILLHOP
+    - EXPERIMENTAL
+    - AMBIENT
   example: https://bandcamp.com/EmbeddedPlayer/album=1276273432/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: WOLFEARS
   tags:
@@ -924,10 +970,19 @@
   tags:
     - ELECTRONIC
     - EDM
+    - TRANCE
+    - HARD TRANCE
+    - CHILLOUT
+    - HOUSE
   example: https://bandcamp.com/EmbeddedPlayer/album=2544398716/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: RETRI
   tags:
     - ELECTRONIC
+    - EDM
+    - EXPERIMENTAL
+    - DUBSTEP
+    - TECHNO
+    - HIP-HOP
   example: https://bandcamp.com/EmbeddedPlayer/album=3203857210/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: BRICK ZELTNER
   tags:
@@ -950,6 +1005,9 @@
 - name: '{ELSEIF}'
   tags:
     - ELECTRONIC
+    - PROGRESSIVE TRANCE
+    - PROGRESSIVE HOUSE
+    - TRANCE
   example: https://bandcamp.com/EmbeddedPlayer/album=3519360638/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: JEREMY BLAKE
   tags:
@@ -961,6 +1019,9 @@
 - name: FRIZK
   tags:
     - ELECTRONIC
+    - ALTERNATIVE
+    - ART POP
+    - SYNTH POP
   example: https://bandcamp.com/EmbeddedPlayer/album=2731329389/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: STOMACH BOOK
   tags:
@@ -988,6 +1049,15 @@
 - name: BASSDOG
   tags:
     - ELECTRONIC
+    - EDM
+    - TECHNO
+    - UKG
+    - TRAP
+    - WAVE
+    - FUTURE HOUSE
+    - HOUSE
+    - HARDSTYLE
+    - BREAKCORE
   example: https://bandcamp.com/EmbeddedPlayer/album=2855759103/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: EXIT MOUSE
   tags:
@@ -1061,17 +1131,18 @@
     - INDIE POP
     - DUB POP
   example: https://bandcamp.com/EmbeddedPlayer/album=4218130054/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-- name: 'MAGE MASHER '
+- name: MAGE MASHER
   tags:
     - ELECTRONIC
     - EDM
     - BREAKS
     - LOFI
-    - DUBSTEP
     - TRAP
     - WAVE
     - CHILLOUT
+    - DUBSTEP
   example: https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2247045602&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true
+  note: FKA NOKBIENT
 - name: PER INK
   tags:
     - ROCK
@@ -1108,15 +1179,22 @@
 - name: COWL
   tags:
     - ELECTRONIC
-    - E
+    - ELECTRONICA
+    - TECHNO
+    - DOWNTEMPO
   example: https://bandcamp.com/EmbeddedPlayer/album=2462082897/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: TRDRT
   tags:
     - ELECTRONIC
+    - AMBIENT
+    - DRONE
+    - EXPERIMENTAL
   example: https://bandcamp.com/EmbeddedPlayer/album=1598279708/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: AGATE FLOW
   tags:
     - AMBIENT
+    - NOISE
+    - EXPERIMENTAL
   example: https://bandcamp.com/EmbeddedPlayer/album=1748753382/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: MARTINI DOG
   tags:
@@ -1134,10 +1212,20 @@
 - name: IAN MARTYN
   tags:
     - ELECTRONIC
+    - ROCK
+    - ORCHESTRAL
+    - NEW WAVE
+    - SYNTHPOP
+    - POP ROCK
+    - SINGER-SONGWRITER
   example: https://bandcamp.com/EmbeddedPlayer/album=4085991693/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: FXBRKR
   tags:
     - ELECTRONIC
+    - EDM
+    - HAPPY HARDCORE
+    - BREAKCORE
+    - HARD DANCE
   example: https://bandcamp.com/EmbeddedPlayer/album=61416270/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: KAIJU THE CAT
   tags:
@@ -1259,10 +1347,16 @@
 - name: MEIKUREY
   tags:
     - ELECTRONIC
+    - EXPERIMENTAL
+    - ROCK
   example: https://bandcamp.com/EmbeddedPlayer/album=2251604909/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: BAGEL FANCLUB
   tags:
     - ELECTRONIC
+    - GABBER
+    - BREAKCORE
+    - SPEEDCORE
+    - GLITCH
   example: https://bandcamp.com/EmbeddedPlayer/album=3843402935/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: MICHAEL CERA PALIN
   tags:
@@ -1283,6 +1377,10 @@
 - name: SPRIT
   tags:
     - ELECTRONIC
+    - EXPERIMENTAL
+    - BREAKCORE
+    - DUBSTEP
+    - JUNGLE
   example: https://bandcamp.com/EmbeddedPlayer/album=4055540835/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: SKUNK SURFEIT
   tags:
@@ -1301,11 +1399,19 @@
 - name: ODAE
   tags:
     - ELECTRONIC
+    - EXPERIMENTAL POP
+    - INDIETRONICA
+    - NOISE POP
+    - GLITCH POP
   example: https://bandcamp.com/EmbeddedPlayer/album=255684128/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: NIOMI
   tags:
     - ELECTRONIC
     - ALTERNATIVE
+    - HYPERPOP
+    - INDIETRONICA
+    - DANCE PUNK
+    - ROCK
   example: https://bandcamp.com/EmbeddedPlayer/album=387595690/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: SILLY RABBIT ORCHESTRA
   tags:
@@ -1316,6 +1422,7 @@
   tags:
     - ELECTRONIC
     - DIGITAL FUSION
+    - CHIPTUNE
   example: https://bandcamp.com/EmbeddedPlayer/album=2505486879/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: LOCAL NOTHING
   tags:
@@ -1346,6 +1453,9 @@
 - name: MAGFOXX
   tags:
     - ELECTRONIC
+    - BREAKCORE
+    - JUNGLE
+    - GABBER
   example: https://bandcamp.com/EmbeddedPlayer/album=1150273082/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: NELLATIVE
   tags:
@@ -1357,14 +1467,26 @@
   tags:
     - ELECTRONIC
     - EDM
+    - HOUSE
+    - FRENCH HOUSE
+    - BASS HOUSE
+    - TECH HOUSE
   example: https://bandcamp.com/EmbeddedPlayer/album=3739261642/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: LUMARIA
   tags:
     - ELECTRONIC
+    - HAPPY HARDCORE
+    - BREAKCORE
+    - CHIPTUNE
+    - JUNGLE
   example: https://bandcamp.com/EmbeddedPlayer/album=257983230/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: RESONANT INTERLOPER
   tags:
-    - E
+    - EXPERIMENTAL
+    - DARK AMBIENT
+    - DRONE
+    - NOISE
+    - POST ROCK
   example: https://bandcamp.com/EmbeddedPlayer/album=3193997352/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: NARPY
   tags:
@@ -1377,16 +1499,19 @@
 - name: SOPHIAAAAHJKL;8901
   tags:
     - ELECTRONIC
-    - EXPERIMENTAL
-    - BREAKCORE
-    - BREAKS
-    - JUNGLE
-    - MASHCORE
     - IDM
+    - BREAKCORE
+    - MASHCORE
+    - JUNGLE
+    - EXPERIMENTAL
   example: https://bandcamp.com/EmbeddedPlayer/album=1141646437/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: DAISY FAWN
   tags:
     - ELECTRONIC
+    - ACID HOUSE
+    - NEW JACK SWING
+    - GARAGE
+    - TRANCE
   example: https://bandcamp.com/EmbeddedPlayer/album=1703034470/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: IVYCOMB
   tags:
@@ -1457,6 +1582,8 @@
 - name: DOWNINGLY
   tags:
     - ALTERNATIVE
+    - SOFT ROCK
+    - SINGER-SONGWRITER
   example: https://bandcamp.com/EmbeddedPlayer/album=4269946973/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: MELLOWDROME
   tags:

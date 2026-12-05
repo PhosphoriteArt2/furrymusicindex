@@ -1134,16 +1134,16 @@
     - INDIE POP
     - DUB POP
   example: https://bandcamp.com/EmbeddedPlayer/album=4218130054/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-- name: 'MAGE MASHER'
+- name: MAGE MASHER
   tags:
-    - 'ELECTRONIC'
-    - 'EDM'
-    - 'BREAKS'
-    - 'LOFI'
-    - 'TRAP'
-    - 'WAVE'
-    - 'CHILLHOP'
-    - 'DUBSTEP'
+    - ELECTRONIC
+    - EDM
+    - BREAKS
+    - LOFI
+    - TRAP
+    - WAVE
+    - CHILLOUT
+    - DUBSTEP
   example: https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2247045602&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true
   note: FKA NOKBIENT
 - name: PER INK
@@ -1220,7 +1220,7 @@
     - NEW WAVE
     - SYNTHPOP
     - POP ROCK
-    - SINGER- SONGWRITER
+    - SINGER-SONGWRITER
   example: https://bandcamp.com/EmbeddedPlayer/album=4085991693/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: FXBRKR
   tags:

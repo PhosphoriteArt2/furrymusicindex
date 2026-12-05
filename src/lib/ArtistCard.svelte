@@ -88,7 +88,14 @@
 		</div>
 	{/if}
 	<div class="mb-4 text-2xl font-bold uppercase">
-		{entry.name}
+		<span>
+			{entry.name}
+		</span>
+		{#if entry.note}
+			<span class="text-xs font-light lowercase italic">
+				({entry.note})
+			</span>
+		{/if}
 	</div>
 	<div class="text-xl uppercase">
 		{entry.tags.join(', ')}

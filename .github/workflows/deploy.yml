@@ -16,21 +16,21 @@ concurrency: # prevent concurrent deploys doing strange things
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment: 
+    environment:
       name: neocities
       url: https://furrymusicindex-test.neocities.org/
 
     steps:
-    - uses: actions/checkout@v7
-    - name: Node Setup
-      uses: pnpm/setup@v3
-    - name: build site
-      run: pnpm run build
-    - name: Deploy to neocities
-      uses: bcomnes/deploy-to-neocities@v3
-      with:
-        api_key: ${{ secrets.NEOCITIES_API_TOKEN }}
-        cleanup: true
-        dist_dir: build
-        protected_files: 'dropbox/*'
-        preview_before_deploy: true
+      - uses: actions/checkout@v7
+      - name: Node Setup
+        uses: pnpm/setup@v3
+      - name: build site
+        run: pnpm run build
+      - name: Deploy to neocities
+        uses: bcomnes/deploy-to-neocities@v3
+        with:
+          api_key: ${{ secrets.NEOCITIES_API_TOKEN }}
+          cleanup: true
+          dist_dir: build
+          protected_files: 'dropbox/*'
+          preview_before_deploy: true

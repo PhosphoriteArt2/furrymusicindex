@@ -27,7 +27,7 @@
 </script>
 
 <svelte:head>
-  <title>FURRY MUSIC INDEX</title>
+	<title>FURRY MUSIC INDEX</title>
 </svelte:head>
 
 <div class="relative font-normal text-xl text-white">
@@ -37,7 +37,7 @@
 				<Intro />
 				<Search bind:search bind:tags allTags={data.allTags} />
 				<MusicIndex {music} />
-        <Info />
+				<Info />
 			</div>
 		</div>
 	</div>

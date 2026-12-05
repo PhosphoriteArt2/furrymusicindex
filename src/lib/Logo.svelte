@@ -20,7 +20,7 @@
 	};
 </script>
 
-<div class="h-[340px] w-full -z-10 pointer-events-none" use:parallax>
+<div class="pointer-events-none -z-10 h-[340px] w-full" use:parallax>
 	<picture>
 		<source type="image/avif" srcset="{logo_smol_avif} 750w {logo_avif} 2000w" />
 		<source type="image/webp" srcset="{logo_smol_webp} 750w {logo_webp} 2000w" />

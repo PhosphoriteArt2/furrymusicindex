@@ -62,13 +62,18 @@
     - SLACKER ROCK
     - EXPERIMENTAL
   example: https://bandcamp.com/EmbeddedPlayer/album=815916213/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-- name: ♥
+- name: ♥GOJII♥
   tags:
-    - GOJII
+    - ELECTRONIC
+    - EDM
+    - UKG
+    - TRANCE
+    - PROGRESSIVE HOUSE
+    - BREAKS
   example: https://bandcamp.com/EmbeddedPlayer/album=771676896/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: LULAMOON
   tags:
-    - HIP HOP
+    - HIP-HOP
     - RAP
     - BOOM BAP
     - LOFI
@@ -425,9 +430,13 @@
     - HAPPY HARDCORE
     - JERSEY CLUB
   example: https://bandcamp.com/EmbeddedPlayer/album=4233934530/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-- name: EMIL KJ
+- name: EMIL KJØLHEDE
   tags:
-    - Ø
+    - AMBIENT
+    - ELECTRONIC
+    - PUNK
+    - INDIE ROCK
+    - EXPERIMENTAL
   example: https://bandcamp.com/EmbeddedPlayer/album=386101774/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: LAMPING
   tags:
@@ -1044,7 +1053,14 @@
   example: https://bandcamp.com/EmbeddedPlayer/album=4218130054/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: 'MAGE MASHER '
   tags:
-    - (FKA NOKBIENT)
+    - ELECTRONIC
+    - EDM
+    - BREAKS
+    - LOFI
+    - DUBSTEP
+    - TRAP
+    - WAVE
+    - CHILLOUT
   example: https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2247045602&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true
 - name: PER INK
   tags:

@@ -11,6 +11,15 @@
 	let placeholder = $state(!initialLoaded);
 	let refState = $state({ didObserve: false, at: 0 });
 
+const embedHeight = $derived.by(() => {
+        if (entry.example.includes("apple")) {
+            return "500px";
+        } else if (entry.example.includes("soundcloud")) {
+            return "500px";
+        }
+        return "120px";  // default
+    })
+
 	const lazy: Action<HTMLDivElement> = (el) => {
 		let timeouts: ReturnType<typeof setTimeout>[] = [];
 		const io = new IntersectionObserver(
@@ -60,15 +69,15 @@
 
 <div class="flex w-full flex-col my-8" use:lazy>
 	{#if placeholder}
-		<div class="relative mb-4 flex h-30 w-32 items-center pl-16">
+		<div class="relative mb-4 flex w-32 items-center pl-16" style="height: {embedHeight}">
 			{@render loader(false)}
 		</div>
 	{:else}
-		<div class="relative mb-4 flex h-30 w-full items-center justify-center">
+		<div class="relative mb-4 flex w-full items-center justify-center" style="height: {embedHeight}">
 			{@render loader(true)}
 			<iframe
 				title="Example track from {entry.name}"
-				style="border: 0; width: 100%; height: 120px; z-index: 10;"
+				style="border: 0; width: 100%; height: {embedHeight}; z-index: 10;"
 				seamless
 				src={entry.example}
 			></iframe>

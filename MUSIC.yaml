@@ -1375,7 +1375,13 @@
   example: https://bandcamp.com/EmbeddedPlayer/album=442173921/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: SOPHIAAAAHJKL;8901
   tags:
-    - E
+    - ELECTRONIC
+    - EXPERIMENTAL
+    - BREAKCORE
+    - BREAKS
+    - JUNGLE
+    - MASHCORE
+    - IDM
   example: https://bandcamp.com/EmbeddedPlayer/album=1141646437/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: DAISY FAWN
   tags:
@@ -1451,3 +1457,17 @@
   tags:
     - ALTERNATIVE
   example: https://bandcamp.com/EmbeddedPlayer/album=4269946973/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: MELLOWDROME
+  tags:
+    - ALTERNATIVE
+    - CHILLGAZE
+    - DOWNTEMPO
+    - LOFI
+  example: https://bandcamp.com/EmbeddedPlayer/album=3400247016/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: CLIMBING ANTAPEX
+  tags:
+    - METAL
+    - DEATH METAL
+    - PROGRESSIVE METAL
+    - POST METAL
+  example: https://bandcamp.com/EmbeddedPlayer/album=1267051089/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/

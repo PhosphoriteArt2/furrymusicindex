@@ -20,16 +20,14 @@
 	};
 </script>
 
-<div class="pointer-events-none -z-10 h-[340px] w-full" use:parallax>
+<div class="pointer-events-none -z-10 h-[200px] w-full md:h-[340px]" use:parallax>
 	<picture>
 		<source type="image/avif" srcset="{logo_smol_avif} 750w {logo_avif} 2000w" />
 		<source type="image/webp" srcset="{logo_smol_webp} 750w {logo_webp} 2000w" />
 		<source type="image/png" srcset="{logo_smol_png} 750w {logo_png} 2000w" />
 		<img
 			src={logo_webp}
-			width="2000"
-			height="825"
-			class="object-contain"
+			class="h-full w-full object-cover object-center"
 			alt="FURRY MUSIC INDEX (created by one person with ADHD that will probably struggle to maintain it well)"
 		/>
 	</picture>

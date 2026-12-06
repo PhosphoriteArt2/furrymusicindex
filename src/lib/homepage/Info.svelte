@@ -5,8 +5,7 @@
 		but the sheer amount of people making music (and sheer amount of executive dysfunction I have)
 		means it's inevitable that I'll fail to show you ever single artist myself, which is why it's
 		crucial for the community to be proactive in sharing artists they're passionate about and want
-		to see supported. (Also there's so much music here the site barely works so I'm afraid to add
-		more lol.) No one single person can handle a job that big so if you want to be part of showing
+		to see supported. No one single person can handle a job that big so if you want to be part of showing
 		how diverse the community's tastes are and seeing musicians afford to pay their bills and keep
 		creating, get involved. Promote the musicians you're passionate about. Hype musicians to your
 		friends, word of mouth from a friend that knows your tastes is worth more than you think. If you

@@ -9,7 +9,7 @@
 			doesn't showcase the specific genre you're looking for, it's likely in another release in the
 			artist's discography as many musicians here are passionate about a diverse range of sounds and
 			it's worth exploring their other releases. <strong>if you don't see yourself here, please be patient. the database for this is maintaine by a single person and this is a work in progresss.</strong> there are more resources <a href="#info">
-				at the bottom of this page!
+			at the bottom of this page!
 			</a>
 		</span>
 	</p>

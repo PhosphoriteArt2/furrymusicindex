@@ -1612,3 +1612,9 @@
     - JUNGLE
     - TRANCE
   example: https://bandcamp.com/EmbeddedPlayer/album=455171301/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+  - name: COYOTE2
+    - ELECTRONIC
+    - EXPERIMENTAL
+    - DIGICORE
+    - CLOUD RAP
+  example: https://bandcamp.com/EmbeddedPlayer/album=2483181381/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/

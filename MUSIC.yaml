@@ -1598,6 +1598,7 @@
     - AMBIENT TECHNO
   example: https://bandcamp.com/EmbeddedPlayer/album=1942089285/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: CONCRETE
+  tags:
     - ELECTRONIC
     - EXPERIMENTAL
     - AMBIENT ELECTRONIC
@@ -1605,6 +1606,7 @@
     - EXPERIMENTAL AMBIENT
   example: https://bandcamp.com/EmbeddedPlayer/album=2255887608/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: PENELOPE MURIDAE
+  tags:
     - ELECTRONIC
     - POP
     - BREAKBEAT
@@ -1613,14 +1615,36 @@
     - TRANCE
   example: https://bandcamp.com/EmbeddedPlayer/album=455171301/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
   - name: COYOTE2
+    tags:
     - ELECTRONIC
     - EXPERIMENTAL
     - DIGICORE
     - CLOUD RAP
   example: https://bandcamp.com/EmbeddedPlayer/album=2483181381/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
   - name: CRUSTMUTT
+    tags:
     - ALTERNATIVE
     - HIP-HOP
     - RAP
     - HYPERPOP
   example: https://bandcamp.com/EmbeddedPlayer/album=2332149010/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+  - name: K_AREL
+    tags:
+    - ALTERNATIVE
+    - ELECTRONIC
+    - HARDSTYLE
+    - ART PUNK
+    - ART ROCK
+    - EXPERIMENTAL
+    - SCREAMO
+  example: https://bandcamp.com/EmbeddedPlayer/album=1668468684/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+  - name: EMMYBOOM
+    tags:
+    - EXPERIMENTAL
+    - DARIACORE
+    - DIGICORE
+    - HIP-HOP
+    - HYPERPOP
+    - ELECTRONIC
+    - EXPERIMENTAL HIP-HOP
+  example: https://bandcamp.com/EmbeddedPlayer/album=1765556955/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/

@@ -1614,6 +1614,39 @@
     - JUNGLE
     - TRANCE
   example: https://bandcamp.com/EmbeddedPlayer/album=455171301/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+
+
+
+
+
+
+
+
+
+- name: SPLATTERTOON909
+  tags:
+    - SPEEDCORE
+    - BREAKCORE
+    - HARD TECHNO
+    - AMBIENT TECHNO
+  example: https://bandcamp.com/EmbeddedPlayer/album=1942089285/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: CONCRETE
+  tags:
+    - ELECTRONIC
+    - EXPERIMENTAL
+    - AMBIENT ELECTRONIC
+    - AMBIENT POP
+    - EXPERIMENTAL AMBIENT
+  example: https://bandcamp.com/EmbeddedPlayer/album=2255887608/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: PENELOPE MURIDAE
+  tags:
+    - ELECTRONIC
+    - POP
+    - BREAKBEAT
+    - AMBIENT
+    - JUNGLE
+    - TRANCE
+  example: https://bandcamp.com/EmbeddedPlayer/album=455171301/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
   - name: COYOTE2
     tags:
     - ELECTRONIC

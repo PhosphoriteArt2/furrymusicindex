@@ -1614,55 +1614,22 @@
     - JUNGLE
     - TRANCE
   example: https://bandcamp.com/EmbeddedPlayer/album=455171301/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-
-
-
-
-
-
-
-
-
-- name: SPLATTERTOON909
+- name: COYOTE2
   tags:
-    - SPEEDCORE
-    - BREAKCORE
-    - HARD TECHNO
-    - AMBIENT TECHNO
-  example: https://bandcamp.com/EmbeddedPlayer/album=1942089285/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-- name: CONCRETE
-  tags:
-    - ELECTRONIC
-    - EXPERIMENTAL
-    - AMBIENT ELECTRONIC
-    - AMBIENT POP
-    - EXPERIMENTAL AMBIENT
-  example: https://bandcamp.com/EmbeddedPlayer/album=2255887608/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-- name: PENELOPE MURIDAE
-  tags:
-    - ELECTRONIC
-    - POP
-    - BREAKBEAT
-    - AMBIENT
-    - JUNGLE
-    - TRANCE
-  example: https://bandcamp.com/EmbeddedPlayer/album=455171301/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-  - name: COYOTE2
-    tags:
     - ELECTRONIC
     - EXPERIMENTAL
     - DIGICORE
     - CLOUD RAP
   example: https://bandcamp.com/EmbeddedPlayer/album=2483181381/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-  - name: CRUSTMUTT
-    tags:
+- name: CRUSTMUTT
+  tags:
     - ALTERNATIVE
     - HIP-HOP
     - RAP
     - HYPERPOP
   example: https://bandcamp.com/EmbeddedPlayer/album=2332149010/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-  - name: K_AREL
-    tags:
+- name: K_AREL
+  tags:
     - ALTERNATIVE
     - ELECTRONIC
     - HARDSTYLE
@@ -1671,8 +1638,8 @@
     - EXPERIMENTAL
     - SCREAMO
   example: https://bandcamp.com/EmbeddedPlayer/album=1668468684/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-  - name: EMMYBOOM
-    tags:
+- name: EMMYBOOM
+  tags:
     - EXPERIMENTAL
     - DARIACORE
     - DIGICORE
